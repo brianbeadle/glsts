@@ -6,7 +6,7 @@ Replication material for the Short Communication "Sex-specific suicide trends in
 
 | File | Description |
 | --- | --- |
-| `analysis.R` | Reproduces all results in the article and in this document, and saves the figures |
+| `01-script.R` | Reproduces all results in the article and in this document, and saves the figures |
 | `BEXLD1_20261022-190132.csv` | Suicide deaths by year, district, sex, and single year of age, 1983–2010. Statistics Greenland, archived table BEELD1 (file name BEXLD1), cause "E48 Suicide" |
 | `SUXLDA1A_20261022-190231.csv` | Deaths with underlying cause "Suicide and attempted suicide" by year, district, sex, and single year of age, 2002–2023. Statistics Greenland, table SUELDA1A (file name SUXLDA1A). The category contains deaths only |
 | `BEXSTC_20261022-190009.csv` | Population on 1 January by district, sex, and single year of age, 1977–2026. Statistics Greenland, table BEESTC (file name BEXSTC) |
@@ -15,7 +15,7 @@ Replication material for the Short Communication "Sex-specific suicide trends in
 
 ## Reproducing the results
 
-Set the working directory at the top of `analysis.R` to the folder containing the three data files and run the script. It prints all results to the console and saves `figure1.pdf` and `figureR1.pdf`. Fitting the models takes a few minutes on four cores.
+Set the working directory at the top of `01-script.R` to the folder containing the three data files and run the script. It prints all results to the console and saves `figure1.pdf` and `figureR1.pdf`. Fitting the models takes a few minutes on four cores.
 
 Results were produced with R 4.5.1, brms 2.23.0, cmdstanr 0.8.0, CmdStan 2.38.0, loo 2.10.1, posterior 1.7.0, mgcv 1.9-3, and ggplot2 4.0.3 on Windows 11. The script ends by printing `sessionInfo()`.
 
