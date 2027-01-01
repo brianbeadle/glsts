@@ -17,7 +17,9 @@ Replication material for the Short Communication "Sex-specific suicide trends in
 
 Set the working directory at the top of `01-script.R` to the folder containing the three data files and run the script. It prints all results to the console and saves `figure1.pdf` and `figureR1.pdf`. Fitting the models takes a few minutes on four cores.
 
-Results were produced with R 4.5.1, brms 2.23.0, cmdstanr 0.8.0, CmdStan 2.38.0, loo 2.10.1, posterior 1.7.0, mgcv 1.9-3, and ggplot2 4.0.3 on Windows 11. The script ends by printing `sessionInfo()`.
+Results were produced with ```R``` 4.5.1, ```brms``` 2.23.0, ```cmdstanr``` 0.8.0, ```CmdStan``` 2.38.0, ```loo``` 2.10.1, ```posterior``` 1.7.0, ```mgcv``` 1.9-3, and ```ggplot2``` 4.0.3 on Windows 11. The script ends by printing `sessionInfo()`.
+
+*Note: Rerunning the models on another machine or ```CmdStan``` version gives slightly different posterior summaries, typically in the second decimal, without changing the conclusions.* 
 
 ## Guide to the article
 
