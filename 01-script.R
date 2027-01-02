@@ -9,7 +9,8 @@ rm(list = ls())
 library(brms)
 library(ggplot2)
 
-setwd("path/to/folder")
+# Set working drive here!!!
+setwd()
 set.seed(82)
 
 # Reading StatBank files, where "-" means zero
